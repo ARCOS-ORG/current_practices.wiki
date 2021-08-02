@@ -1,6 +1,6 @@
 # Sections
 
-* Automation
+* [[Automation]]
 * Containerisation
 * [[Infrastructure]]
 * Networking
