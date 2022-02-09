@@ -7,6 +7,7 @@
 * [[Automation]]
 * Containerisation
 * [[Infrastructure]]
+* [[Registry]]
 * Networking
 * Security
 * Storage
