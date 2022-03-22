@@ -10,5 +10,5 @@
 * [[Registry]]
 * Networking
 * Security
-* Storage
+* [[Storage]]
 * Operations
